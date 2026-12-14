@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Books</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f6f8;
+      color: #222;
+      margin: 0;
+      padding: 30px;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 24px;
+    }
+
+    .book-list {
+      max-width: 700px;
+      margin: 0 auto;
+      display: grid;
+      gap: 16px;
+    }
+
+    .book-card {
+      background: #ffffff;
+      padding: 18px 20px;
+      border-radius: 8px;
+      border-left: 5px solid #2b6cb0;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    }
+
+    .book-title {
+      font-size: 1.2rem;
+      font-weight: bold;
+      margin: 0 0 6px 0;
+    }
+
+    .book-author {
+      color: #555;
+      font-size: 0.95rem;
+      margin: 0 0 10px 0;
+    }
+
+    .book-note {
+      margin: 0;
+      line-height: 1.5;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>My Books</h1>
+
+  <div class="book-list">
+    <div class="book-card">
+      <p class="book-title">The Pragmatic Programmer</p>
+      <p class="book-author">by Andrew Hunt &amp; David Thomas</p>
+      <p class="book-note">Great practical tips on writing clean code and solving problems.</p>
+    </div>
+
+    <div class="book-card">
+      <p class="book-title">Atomic Habits</p>
+      <p class="book-author">by James Clear</p>
+      <p class="book-note">Easy-to-apply ideas for building small daily habits.</p>
+    </div>
+
+    <div class="book-card">
+      <p class="book-title">Clean Code</p>
+      <p class="book-author">by Robert C. Martin</p>
+      <p class="book-note">Helpful reminders on naming, functions, and readable structure.</p>
+    </div>
+  </div>
+
+</body>
+</html>
